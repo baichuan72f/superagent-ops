@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "workspaces": {
+    "bot_61a27b39322a4a2f809bcfb3fab56ced": "/home/agent/src/S_Quanter"
+  },
+  "accessPolicies": {
+    "bot_61a27b39322a4a2f809bcfb3fab56ced": {
+      "direct": {
+        "mode": "allowlist",
+        "open": {
+          "defaultCanExecuteCommands": false,
+          "commandPermissionOverrides": []
+        },
+        "allowlist": {
+          "users": []
+        }
+      },
+      "group": {
+        "mode": "open",
+        "open": {
+          "defaultCanExecuteCommands": true,
+          "commandPermissionOverrides": []
+        },
+        "allowlist": {
+          "users": []
+        }
+      }
+    }
+  },
+  "busyMessageModes": {
+    "bot_61a27b39322a4a2f809bcfb3fab56ced": "steer"
+  }
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=DSH Super Agent (GitHub dsh-super-agent, profile: superagent)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=agent
+Group=agent
+WorkingDirectory=/home/agent
+Environment=HOME=/home/agent
+Environment=NODE_OPTIONS=--dns-result-order=ipv4first
+Environment=PATH=/home/agent/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=DSH_SUPER_AGENT_HOME=/home/agent/state/super-agent-workspace
+UnsetEnvironment=HERMES_HOME OPENCLAW_HOME
+UMask=0077
+ExecStart=/usr/local/bin/dsh --profile superagent --no-open
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/agent/state/super-agent/service.log
+StandardError=append:/home/agent/state/super-agent/service.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=Reconnect DSH-IM Feishu/WeCom bots when disconnected
+After=network-online.target superagent.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=agent
+Group=agent
+WorkingDirectory=/home/agent/src/S_Quanter
+Environment=HOME=/home/agent
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /home/agent/src/S_Quanter/tools/dsh_im_health.py

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run requirements orchestrator every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+Persistent=true
+Unit=requirements-orchestrator.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,75 @@
+{
+  "folder_token": "ReLZfswcnlIFfhdCPh7cnKYtnkh",
+  "folder_url": "https://ycnfi1vdyzrs.feishu.cn/drive/folder/ReLZfswcnlIFfhdCPh7cnKYtnkh",
+  "documents": {
+    "00. 顶层：S_Quanter 项目导航与阅读顺序.md": {
+      "token": "X69fdwbl4oeqBTxsO9Zc300Hnkh",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/X69fdwbl4oeqBTxsO9Zc300Hnkh",
+      "wiki_node_token": "VqfWwH4r3icuAIkh5f5cx2rEnKj"
+    },
+    "01. 背景：立项与关键转折.md": {
+      "token": "HZlFdZWY9ouES5xaNYlcdTBHnIg",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/HZlFdZWY9ouES5xaNYlcdTBHnIg",
+      "wiki_node_token": "KkqawUoBMiOCHUkAZ2HcrA0dn36",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/KkqawUoBMiOCHUkAZ2HcrA0dn36"
+    },
+    "02. 边界：管什么与不管什么.md": {
+      "token": "JpZNdBx7YoJhKlx1aKfcwXhDnjb",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/JpZNdBx7YoJhKlx1aKfcwXhDnjb",
+      "wiki_node_token": "Gv13wR1kbi9SckkSBHTcNePQn74",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/Gv13wR1kbi9SckkSBHTcNePQn74"
+    },
+    "03. 参考：数据源改造说明.md": {
+      "token": "DU85dgTiloF76axdRoMciJYpnPe",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/DU85dgTiloF76axdRoMciJYpnPe",
+      "wiki_node_token": "L5mxwdFLKi19XAk1Wkmc1UV1nMg",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/L5mxwdFLKi19XAk1Wkmc1UV1nMg"
+    },
+    "10. 工程：全局工程汇总与导读.md": {
+      "token": "KB5QdrBQAoXRCVxETDAc6encnCd",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/KB5QdrBQAoXRCVxETDAc6encnCd",
+      "wiki_node_token": "CLqTwhcOSimNlMkYsLRc8fhknoh",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/CLqTwhcOSimNlMkYsLRc8fhknoh"
+    },
+    "11. 清单：技术栈与运行入口.md": {
+      "token": "PE1RduOLXoGDuwx5MzKcNMHmntc",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/PE1RduOLXoGDuwx5MzKcNMHmntc",
+      "wiki_node_token": "K4NMwvMSFiYzpCkvf6bcu00SnNc",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/K4NMwvMSFiYzpCkvf6bcu00SnNc"
+    },
+    "12. 说明：目录结构与数据边界.md": {
+      "token": "FKKhdlRoqoLpEaxs83xcX2e2njf",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/FKKhdlRoqoLpEaxs83xcX2e2njf",
+      "wiki_node_token": "FybOwR01GiDr7dk7dbucoMDAnXc",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/FybOwR01GiDr7dk7dbucoMDAnXc"
+    },
+    "20. 运维：全局运维汇总与导读.md": {
+      "token": "EsIMdHwiNoi0C1xUvlhcx4uJn2d",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/EsIMdHwiNoi0C1xUvlhcx4uJn2d",
+      "wiki_node_token": "XtM9weTm8i4HqskYeAWc4TUwnXc",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/XtM9weTm8i4HqskYeAWc4TUwnXc"
+    },
+    "21. 说明：跑批与看板运行.md": {
+      "token": "YmJXdfDeZoGLC7xHqBAc9YWZnNb",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/YmJXdfDeZoGLC7xHqBAc9YWZnNb",
+      "wiki_node_token": "IAWIwBm4fiNorpk4V8Ocz7HlnCd",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/IAWIwBm4fiNorpk4V8Ocz7HlnCd"
+    },
+    "22. 说明：数据更新与故障处理.md": {
+      "token": "BUxgd6BqXomN3nxpWhhcGTJdnTB",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/BUxgd6BqXomN3nxpWhhcGTJdnTB",
+      "wiki_node_token": "Ihjtw1hCRiuzxgkqFYMcZ7eunPd",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/Ihjtw1hCRiuzxgkqFYMcZ7eunPd"
+    },
+    "90. 复盘：全局复盘与留痕.md": {
+      "token": "D7ucd4YlkodsP2xAEi5cmdEanac",
+      "url": "https://ycnfi1vdyzrs.feishu.cn/docx/D7ucd4YlkodsP2xAEi5cmdEanac",
+      "wiki_node_token": "OWEqwYsesiXbxXkh2CBcl04Mnde",
+      "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/OWEqwYsesiXbxXkh2CBcl04Mnde"
+    }
+  },
+  "owner_open_id": "ou_5989f2b6e739c7c862c625aa1f9195d6",
+  "wiki_space_id": "7716826296948378574",
+  "wiki_parent_node_token": "XnXrw0m68iVlJ1kmF1wcBvqEnBd",
+  "wiki_url": "https://ycnfi1vdyzrs.feishu.cn/wiki/space/7716826296948378574"
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Check DSH-IM bot connections every minute
+
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=1min
+Persistent=true
+Unit=dsh-im-health.service
+
+[Install]
+WantedBy=timers.target

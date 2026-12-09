@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+*.secret
+*.token
+.credentials*
+secrets/
+auth/
+
+# runtime state
+state/
+logs/
+*.log
+backups/
+cookies*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# local artifacts
+dist/
+*.tar.gz
+*.zip

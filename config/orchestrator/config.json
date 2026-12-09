@@ -1,0 +1,32 @@
+{
+  "dsh_home": "/home/agent/.dsh",
+  "project_dir": "/home/agent/src/S_Quanter",
+  "history_db": "/home/agent/.dsh/integrations/dsh-im/group-history.sqlite",
+  "bot_config": "/home/agent/.dsh/integrations/dsh-feishu/config.json",
+  "credentials": "/home/agent/.dsh/.credentials.yaml",
+  "intake_group_ids": [
+    "oc_e30685a23022e9f710560a5de6ae4122"
+  ],
+  "topic_group_id": "oc_9b72ef229a6c7840a2b63195f55ccd28",
+  "ledger_dir": "/home/agent/src/S_Quanter/ledger/requirements",
+  "state_dir": "/home/agent/src/S_Quanter/state/requirements-orchestrator",
+  "poll_limit": 200,
+  "dry_run": false,
+  "notes": "聊天群 oc_e306...，话题群 oc_9b72...；阶段1/2已通过真实飞书建话题验证。",
+  "classifier": {
+    "mode": "auto",
+    "base_url": "https://api.nasxixi.cn",
+    "api_key_ref": "NASXIXI_API_KEY",
+    "model": "deepseek-v4.1-flash",
+    "timeout_sec": 8
+  },
+  "super_agent": {
+    "enabled": true,
+    "node": "/usr/bin/node",
+    "bin": "/home/agent/.dsh/profiles/superagent/node_modules/dsh-super-agent/bin/super-agent.mjs",
+    "project": "/home/agent/src/S_Quanter",
+    "data_dir": "/home/agent/state/super-agent",
+    "dispatch": true,
+    "outbox_bridge": true
+  }
+}

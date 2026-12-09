@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "workspaces": {
+    "wecom_136289fa7793bcf2f524a392": "/home/agent/src/S_Quanter"
+  },
+  "accessPolicies": {
+    "wecom_136289fa7793bcf2f524a392": {
+      "direct": {
+        "mode": "open",
+        "open": {
+          "defaultCanExecuteCommands": true,
+          "commandPermissionOverrides": []
+        },
+        "allowlist": {
+          "users": []
+        }
+      },
+      "group": {
+        "mode": "open",
+        "open": {
+          "defaultCanExecuteCommands": true,
+          "commandPermissionOverrides": []
+        },
+        "allowlist": {
+          "users": []
+        }
+      }
+    }
+  },
+  "busyMessageModes": {
+    "wecom_136289fa7793bcf2f524a392": "steer"
+  }
+}

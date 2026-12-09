@@ -1,0 +1,76 @@
+# superagent profile (WSL2 隔离实例)。DSH_HOME=/home/agent/.dsh
+# 面板端口 3083；数据目录隔离在 /home/agent/state/super-agent。
+# 2026-12-08 从本地 fork dsh-superagent 0.16.0 迁移到 GitHub dsh-super-agent 0.18.2。
+
+- id: webserver
+  config:
+    host: 127.0.0.1
+    port: 3083
+
+# 模型 provider:凭据在 /home/agent/.dsh/.credentials.yaml 的 refs。
+# 目前只灌了 NASXIXI_API_KEY;其它 provider 需要时再补键。
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      nasxixi:
+        displayName: nasxixi
+        apiKeyEnv: NASXIXI_API_KEY
+        api: openai-completions
+        baseURL: https://api.nasxixi.cn
+        models:
+          - id: deepseek-v4.1-flash
+            name: deepseek-v4.1-flash
+            contextWindow: 1048576
+      deepseek:
+        displayName: deepseek
+        apiKeyEnv: DEEPSEEK_API_KEY
+        api: openai-completions
+        baseURL: https://api.deepseek.com
+        models:
+          - id: deepseek-chat
+            name: deepseek-chat
+            contextWindow: 131072
+          - id: deepseek-reasoner
+            name: deepseek-reasoner
+            contextWindow: 131072
+
+- id: agent-default-model
+  name: "@deepseek-ai/dsh-agent-default-model"
+  config:
+    provider: nasxixi
+    model: deepseek-v4.1-flash
+
+# 无人值守:执行器以 agent 用户身份、danger-full-access 跑在 WSL 内。
+- id: permission
+  name: "@deepseek-ai/dsh-permission-presets"
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+    defaultPreset: danger-full-access
+
+- id: ui-settings-general
+  config:
+    welcomeNoticeVersion: "2026-09-28.1"
+
+# GitHub 版 dsh-super-agent 的实例数据目录，与旧 fork 的 state 分开。
+- id: super-agent
+  config:
+    dataDir: /home/agent/state/super-agent
+
+- id: preset-standard
+  disabled: false
+
+- id: openviking-memory-runtime
+  config:
+    recallPreferAbstract: false
+    scoreThreshold: 0.3
+    recallLimit: 12

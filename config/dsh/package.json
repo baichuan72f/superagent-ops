@@ -1,0 +1,23 @@
+{
+  "name": "dsh-profile-superagent",
+  "private": true,
+  "dependencies": {
+    "@liustack/modsearch": "^5.10.11",
+    "@openviking/dsh-memory-plugin": "^0.5.33",
+    "@xmanrui/dsh-im": "^5.12.0",
+    "dsh-super-agent": "github:TianzeLuo/dsh-super-agent"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@liustack/modsearch",
+        "@openviking/dsh-memory-plugin",
+        "dsh-super-agent",
+        "@xmanrui/dsh-im",
+        "@deepseek-ai/dsh-experimental-cot-translation-bundle"
+      ]
+    }
+  }
+}
