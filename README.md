@@ -85,6 +85,7 @@ docs/
   better-notes/         S_Quanter 项目文档
   feishu-sync.json      本地文档 ↔ 飞书 Wiki 映射
   ROADMAP-SuperAgent-Gateway.md
+  TRANSFORMATION-PLAN.md    DeerFlow 集成与单任务效率改造计划
 HANDBOOK.md             完整手册
 SKILL.md                AI 技能/部署手册
 ```
